@@ -37,6 +37,8 @@ This comparison shows why event counts and active-day counts answer different qu
 
 Active days are useful for identifying channels that repeatedly appear in the history. They do not reveal whether those dates are spread across the observation window or clustered together. That requires examining the timing, as in the next finding.
 
+![Top 10 channels by distinct active days](watch-history-other-account_active_days.png)
+
 ### Interpretation: AROMATIX and FBFragrances received frequent repeat activity during this observation window. This does not establish which channel received the most viewing time or was the viewer's favourite.
 
 # Finding 2: AROMATIX shows recurring activity, while King Tafah shows a concentrated phase
@@ -55,6 +57,8 @@ The examples were selected for illustration. Exploratory phase candidates had at
 
 A zero on the weekly chart means no identified recorded activity for that channel in that week. It does not establish that the viewer had no interest or watched nothing outside the available history.
 
+![Weekly active days for AROMATIX and King Tafah](weekly_channel_comparison.png)
+
 # Finding 3: some channels receive returns after substantial recorded gaps
 
 ## Chart: “Ten longest recorded gaps before a return.”
@@ -62,6 +66,8 @@ A zero on the weekly chart means no identified recorded activity for that channe
 'Padho with Pratyush' had an event on 19 August and a subsequent return on 9 October. There were 50 intervening UTC dates without identified activity for that channel. Other examples included Matt Pocock, with a 37-day gap, and Connor Sinann, with a 36-day gap.
 
 Each bar represents one completed gap between consecutive active dates for a channel. A channel may therefore appear more than once. Only channels with at least five active days were eligible for this chart.
+
+![Ten longest recorded gaps before a return](channel_return_gaps.png)
 
 ### Interpretation: A long absence from the recorded history can be followed by a return. This is a reason to avoid describing King Tafah's final recorded visit as permanent abandonment. The absence of a return before the dataset ends leaves the later outcome unknown.
 
